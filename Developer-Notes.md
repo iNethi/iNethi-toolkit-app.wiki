@@ -1,7 +1,7 @@
 # Developer notes
-* The iNethi-Phone-App is developed using Expo with React Native. (https://expo.dev/)
+* The iNethi-toolkit-app is developed using Expo with React Native. (https://expo.dev/)
 * To start developing / tweaking the app is quite easy.
-* You will need a Linux machine like Ubuntu / Xubuntu 24.04 with terminal access.
+* You will need a Linux machine like Ubuntu / Xubuntu 26.04 with terminal access.
 * Install the following packages first:
 
 ```bash
@@ -45,16 +45,16 @@ Logged in
 > You can use the `eas whoami` command to see who you are logged in on the EAS server.
 
 
-* Next we can checkout the iNethi-Phone-App.
+* Next we can checkout the iNethi-toolkit-app.
 
 
 ***
 
- ## Checkout iNethi-Phone-App
+ ## Checkout iNethi-toolkit-app
 
 * Checkout the latest git code:
 ```bash
-git clone https://github.com/iNethi/iNethi-Phone-App.git
+git clone https://github.com/iNethi/iNethi-toolkit-app.git
 #If you want / need to create a feature branch
 git branch feature-yoco-payment
 git checkout feature-yoco-payment
@@ -63,12 +63,12 @@ git checkout feature-yoco-payment
 * Issue the following commands after the checkout
 
 ```bash
-cd iNethi-Phone-App/inethi
+cd iNethi-toolkit-app/inethi
 npm install
 npx expo start -c
 #This will launch the app for testing purposes
 npx expo start -c
-Starting project at /home/system/Documents/iNethi/iNethi-Phone-App/inethi
+Starting project at /home/system/Documents/iNethi-toolkit-app/iNethi-toolkit-app/inethi
 Starting Metro Bundler
 warning: Bundler cache is empty, rebuilding (this may take a minute)
 The following packages should be updated for best compatibility with the installed expo version:
@@ -136,9 +136,9 @@ Logs for your project will appear below. Press Ctrl+C to exit.
 ***
 
 ### Adjusting the server to connect to
-* The iNethi-Phone-App interacts with an iNethi backend server.
+* The iNethi-toolkit-app interacts with an iNethi toolkit Backend server.
 * The default server URL it will connect to is: https://backend.inethicloud.net/api/v1
-* If you want to change it simply create a `.env` file under **iNethi-Phone-App/inethi** with the URL that should be used
+* If you want to change it simply create a `.env` file under **iNethi-toolkit-app/inethi** with the URL that should be used
  ```env
    EXPO_PUBLIC_BACKEND_URL=https://backend-dev.inethicloud.net/api/v1
    ```
@@ -239,11 +239,11 @@ Request ID: 9213bd1e-fa6f-43f6-844d-e7f02839380d
 [UPLOAD_APPLICATION_ARCHIVE]   - /tmp/system/eas-build-local-nodejs/51ec88b2-7c2d-4abe-9cc0-0fd27982bb3d/build/inethi/android/app/build/outputs/apk/release/app-release.apk (101.8 MB)
 [UPLOAD_APPLICATION_ARCHIVE] Uploading application archive...
 [PREPARE_ARTIFACTS] Preparing artifacts
-[PREPARE_ARTIFACTS] Writing artifacts to /home/system/Documents/iNethi-wip/iNethi-Phone-App/inethi/build-1782061360587.apk
+[PREPARE_ARTIFACTS] Writing artifacts to /home/system/Documents/iNethi-wip/iNethi-toolkit-app/inethi/build-1782061360587.apk
 [SAVE_CACHE] Local builds do not support saving cache.
 
 Build successful
-You can find the build artifacts in /home/system/Documents/iNethi-wip/iNethi-Phone-App/inethi/build-1782061360587.apk
+You can find the build artifacts in /home/system/Documents/iNethi-wip/iNethi-toolkit-app/inethi/build-1782061360587.apk
 
 ``` 
 * The package can be served from an HTTPS website with a valid FQDN and certificate in order for it to be installed on an Android phone.
