@@ -68,34 +68,28 @@ npm install
 npx expo start -c
 #This will launch the app for testing purposes
 npx expo start -c
-Starting project at /home/system/Documents/iNethi-toolkit-app/iNethi-toolkit-app/inethi
+Starting project at /home/system/Documents/iNethi-toolkit-app/test/iNethi-toolkit-app/inethi
 Starting Metro Bundler
+
 warning: Bundler cache is empty, rebuilding (this may take a minute)
-The following packages should be updated for best compatibility with the installed expo version:
-  expo@53.0.22 - expected version: ~53.0.27
-  expo-constants@17.1.7 - expected version: ~17.1.8
-  expo-router@5.1.5 - expected version: ~5.1.11
-  react-native@0.79.5 - expected version: 0.79.6
-Your project may not work correctly until you install the expected versions of the packages.
 ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-█ ▄▄▄▄▄ █▀▀ ████ ▄█ ▄▄▄▄▄ █
-█ █   █ █▄▀██▀██▀ █ █   █ █
-█ █▄▄▄█ █ ▄ █  ▀ ██ █▄▄▄█ █
-█▄▄▄▄▄▄▄█ █ ▀▄█ █▄█▄▄▄▄▄▄▄█
-█  ▀▄▀▀▄ █▀█  ▄▀▄▄▀  ▄▀▄▄▀█
-███ ▄  ▄▄ ▀▀  ▀ ▀█▄▀ ▀▀█▄▄█
-█▄█▄█▄ ▄█▀▀▄ █  ▄▀█ ▄█ ██▀█
-█▄▀▀▀▀ ▄▄ ▀▄ █▀██ ▄▄ ▀▀██▄█
-█▄▄▄▄▄█▄█▀▄▄█ ▀▄  ▄▄▄ █ ▄ █
-█ ▄▄▄▄▄ █▄▄▄▄ █▄  █▄█  ▀ ▄█
-█ █   █ █▀▄▄▀▄▄▀▀▄ ▄▄ █▀▄██
-█ █▄▄▄█ █▀▀███  █  █▄  ▄█▄█
-█▄▄▄▄▄▄▄█▄█▄██▄▄█▄███▄▄█▄▄█
+█ ▄▄▄▄▄ █ ██▀▀▄▀▄▀█ ▄▄▄▄▄ █
+█ █   █ █  ▀█ ▀▄ ▄█ █   █ █
+█ █▄▄▄█ █▀  █▄▄█▄██ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄█ ▀▄█ █▄█▄▄▄▄▄▄▄█
+█ ▄▀█ ▄▄▀▀█▄█▄█▄ ███ ▀▄▄ ▄█
+█▄█ █▀█▄█▀ ▄█▀▄█  ▀ █▄  ▀██
+█ █▄▄▀ ▄▄▄▀▀▄▀█▄ ▄▀▄▀▀▄ ▀██
+███ ▄▀▄▄█▄ ▄ ▄██▄▄▄█▄▀ ▀███
+█▄▄█▄▄▄▄▄  ▀█▄▀▄▄ ▄▄▄ ▀ ▄▄█
+█ ▄▄▄▄▄ █▀▀ █▀██▀ █▄█ ▀▀▀██
+█ █   █ █▄ ▀▄ █▄█▄▄ ▄▄▀ ▀▀█
+█ █▄▄▄█ █▀▀█ ▄██▄██▄▀█▀▀ ██
+█▄▄▄▄▄▄▄█▄▄▄███▄████▄▄▄▄▄▄█
 
-› Metro waiting on exp://192.168.8.101:8081
-› Scan the QR code above with Expo Go (Android) or the Camera app (iOS)
-
-› Web is waiting on http://localhost:8081
+› Scan the QR code above to open in Expo Go.
+› Metro: exp://192.168.8.137:8081
+› Web: http://localhost:8081
 
 › Using Expo Go
 › Press s │ switch to development build
@@ -121,16 +115,17 @@ Logs for your project will appear below. Press Ctrl+C to exit.
 
 ***
 
-
 ## Expo Go
 * Expo Go is a very handy app that you install on an Android (or Apple) which helps you to test Expo apps.
 * As you can see above the expo app generates a QR code which you can scan from the Expo Go app to launch a working copy of the mobile app on your phone.
-* There is however one gotcha. This Mobile app was created using the Expo SDK53 and the current Expo Go is using SDK54.
-* You thus have to manually download the Expo Go app that uses SDK53 (Instead of using the App store)
-* Here is a link to Expo Go using SDK53: https://expo.dev/go?sdkVersion=53&platform=android&device=true 
-* If all goes well you will see the following on your phone through the Expo Go app:
+* You can install it from the Google Play store on an Android device.
+* When you open the app it allows you to connect to the Expo development environment.
 
-<img  height="400" alt="inethi_app" src="https://github.com/user-attachments/assets/a8e210bf-a5eb-44c0-b08c-b20abf10a08b" />
+<img  width="400" alt="expo_go" src="https://github.com/user-attachments/assets/65a37384-834c-4f68-b9c4-847e06037de8" />
+
+* Once the iNethi toolkit app loded in Expo Go you should see a login screen:
+
+<img width="400" alt="app_login" src="https://github.com/user-attachments/assets/83dbd475-dcc9-4639-9a52-df4b1f855b28" />
 
 
 ***
